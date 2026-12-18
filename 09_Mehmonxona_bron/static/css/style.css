@@ -1,0 +1,49 @@
+/* Dizayn: hashamatli mehmonxona. To'q ko'k, oltin rang va serif sarlavhalar */
+:root {
+  --navy: #14213d;
+  --navy-2: #22355e;
+  --gold: #c9a227;
+  --gold-soft: #f2e6c0;
+  --paper: #fbf8f1;
+  --text: #1d2433;
+  --muted: #5d6474;
+  --line: #e6dfcc;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--text); font: 16px/1.6 "Segoe UI", system-ui, sans-serif; }
+h1, h2, .brand, .price, .room-photo span { font-family: Georgia, "Times New Roman", serif; font-weight: 400; }
+.masthead { background: var(--navy); color: #fff; text-align: center; padding: 28px 20px 0; }
+.brand { display: inline-flex; flex-direction: column; align-items: center; gap: 6px; color: #fff; text-decoration: none; font-size: 1.75rem; letter-spacing: .05em; }
+.stars { color: var(--gold); font-size: .7rem; letter-spacing: .45em; }
+.menu { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 30px; margin-top: 20px; padding: 13px 0; border-top: 1px solid rgba(201, 162, 39, .35); }
+.menu a { color: var(--gold-soft); text-decoration: none; font-size: .78rem; text-transform: uppercase; letter-spacing: .16em; }
+.menu a:hover, .menu a:focus-visible { color: #fff; }
+.page { max-width: 1120px; margin: 0 auto; padding: 0 20px 64px; }
+.hero, .page-head { text-align: center; padding: 52px 0 36px; }
+.eyebrow { margin: 0; color: var(--gold); text-transform: uppercase; letter-spacing: .32em; font-size: .74rem; }
+h1 { margin: 10px 0 14px; font-size: clamp(2rem, 4vw, 2.9rem); line-height: 1.15; color: var(--navy); text-wrap: balance; }
+.note { max-width: 62ch; margin: 0 auto; color: var(--muted); }
+.rooms { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 30px; }
+.room { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--line); transition: transform .2s, box-shadow .2s; }
+.room:hover { transform: translateY(-3px); box-shadow: 0 14px 30px rgba(20, 33, 61, .12); }
+.room-photo { position: relative; aspect-ratio: 16 / 10; overflow: hidden; background: linear-gradient(135deg, var(--navy), var(--navy-2) 60%, #44567d); }
+.room-photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.room-photo span { position: absolute; left: 20px; bottom: 10px; color: var(--gold); font-size: 2.6rem; text-shadow: 0 2px 8px rgba(0, 0, 0, .35); }
+.room-body { display: flex; flex: 1; flex-direction: column; padding: 20px 22px 22px; }
+.room-type { margin: 0; color: #9a7b14; font-size: .75rem; text-transform: uppercase; letter-spacing: .15em; }
+.room h2 { margin: 6px 0 8px; font-size: 1.35rem; color: var(--navy); }
+.room-text { margin: 0 0 16px; color: var(--muted); }
+.price { margin: auto 0 0; padding-top: 14px; border-top: 1px solid var(--line); font-size: 1.25rem; color: var(--navy); }
+.price small { font-family: "Segoe UI", system-ui, sans-serif; font-size: .8rem; color: var(--muted); }
+.search { display: flex; justify-content: center; gap: 10px; margin-bottom: 14px; }
+input, button { font: inherit; padding: 11px 20px; border: 1px solid var(--line); border-radius: 0; }
+input { width: min(420px, 100%); background: #fff; color: var(--text); }
+button { background: var(--navy); border-color: var(--navy); color: var(--gold-soft); letter-spacing: .06em; cursor: pointer; }
+button:hover:not(:disabled) { background: var(--gold); border-color: var(--gold); color: var(--navy); }
+button:disabled { opacity: .35; cursor: default; }
+.status { text-align: center; color: var(--muted); }
+.pager { display: flex; justify-content: center; gap: 10px; padding-top: 30px; }
+.foot { padding: 24px 20px; background: var(--navy); color: var(--gold-soft); text-align: center; font-size: .85rem; letter-spacing: .04em; }
+.empty { grid-column: 1 / -1; text-align: center; }
+code { font-size: .9em; }
+

@@ -1,0 +1,7 @@
+<div class="room-photo">{% if item.photo %}<img src="{{ item.photo.url }}" alt="">{% endif %}<span>{{ item.number }}</span></div>
+<div class="room-body">
+  <p class="room-type">{{ item.room_type.name }} &middot; {{ item.capacity }} kishilik</p>
+  <h2>{{ item.number }}-xona, {{ item.floor }}-qavat</h2>
+  <p class="room-text">{{ item.description }}</p>
+  <p class="price">{{ item.price_label }} <small>/ kecha</small></p>
+</div>
